@@ -1,0 +1,399 @@
+
+   .blogPost {
+     width: 100%;
+     padding: 40px;
+     min-height: 30vh;
+   }
+
+.heroWrapper {
+  display: grid;
+  grid-template-columns: 2fr 600px;
+
+}
+
+.firstHeroSection {
+  background: rgba(26, 26, 26, 1);
+  width: 95%;
+  border-radius: 24px;
+  padding: 20px;
+  position: relative;
+  overflow: hidden;
+
+
+
+  display: flex;
+  align-items: center;
+}
+
+.heroTitle {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+
+  margin: 0;
+
+  font-size: 82px;
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -2px;
+
+  text-transform: uppercase;
+  color: #f3ece8;
+}
+
+.spanH1_1firsteHeroSection {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.spanH1_2firsteHeroSection {
+  display: block;
+}
+
+.startProject {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.circleButton {
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  cursor: pointer;
+
+}
+
+
+
+.startText {
+  color: #cf7d58;
+
+  font-size: 20px;
+  font-weight: 500;
+
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  background: rgba(26, 26, 26, 1);
+  padding: 24px;
+  border-radius: 20px;
+}
+
+.infoItem {
+  background: rgba(31, 31, 31, 1);
+
+  border-radius: 20px;
+
+  padding: 30px 28px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.infoLabel {
+  color: rgba(255, 255, 255, 0.55);
+
+  font-size: 1.8rem;
+  font-weight: 400;
+
+  letter-spacing: 1px;
+}
+
+.infoValue {
+  color: #f5efeb;
+
+  font-size: 24px;
+  font-weight: 500;
+
+  letter-spacing: 1px;
+
+  text-transform: uppercase;
+}
+
+@media (max-width: 1200px) {
+  .heroWrapper {
+    grid-template-columns: 1fr;
+  }
+
+  .heroTitle {
+    font-size: 64px;
+  }
+}
+
+@media (max-width: 768px) {
+  .blogPost {
+    padding: 20px;
+  }
+
+  .firstHeroSection {
+    padding: 40px 30px;
+  }
+
+  .heroTitle {
+    font-size: 42px;
+    gap: 18px;
+  }
+
+  .spanH1_1firsteHeroSection {
+    align-items: flex-start;
+  }
+
+  .startProject {
+    margin-top: 10px;
+  }
+
+  .circleButton {
+    width: 58px;
+    height: 58px;
+  }
+
+  .startText {
+    font-size: 16px;
+  }
+
+  .infoItem {
+    padding: 24px 20px;
+  }
+
+  .infoValue {
+    font-size: 18px;
+  }
+}
+
+      .minimalismBlog {
+        background: #070707;
+        min-height: 100vh;
+        padding: 40px;
+        color: #f5f5f5;
+      }
+
+   .blogWrapper {
+     display: grid;
+     grid-template-columns: 1fr 320px;
+     gap: 32px;
+     align-items: start;
+   }
+
+
+
+   .blogContent {
+     background: rgba(26, 26, 26, 1);
+
+     border-radius: 24px;
+
+     padding: 50px;
+
+     border: 1px solid rgba(255, 255, 255, 0.04);
+   }
+
+   .section {
+     margin-bottom: 70px;
+
+     &:last-child {
+       margin-bottom: 0;
+     }
+   }
+
+   .sectionTitle {
+     font-size: 42px;
+     line-height: 1.2;
+
+     margin-bottom: 36px;
+
+     color: #f3ece8;
+
+     text-transform: uppercase;
+
+     font-weight: 600;
+   }
+
+   .sectionContent {
+     display: flex;
+     flex-direction: column;
+     gap: 28px;
+   }
+
+   .sectionParagraph {
+     color: rgba(255, 255, 255, 0.58);
+
+     font-size: 18px;
+     line-height: 2;
+
+     font-weight: 300;
+   }
+
+   .rightSidebar {
+     display: flex;
+     flex-direction: column;
+     gap: 24px;
+
+     position: sticky;
+     top: 40px;
+   }
+
+   .authorCard {
+     background: rgba(26, 26, 26, 1);
+     border-radius: 24px;
+     padding: 28px;
+   }
+
+   .authorTop {
+     display: flex;
+     align-items: center;
+     gap: 16px;
+     margin-bottom: 24px;
+   }
+
+   .authorAvatar {
+     width: 64px;
+     height: 64px;
+     border-radius: 50%;
+     object-fit: cover;
+   }
+
+   .authorName {
+     font-size: 22px;
+     margin-bottom: 6px;
+     color: #f5efeb;
+   }
+
+   .authorRole {
+     color: rgba(255, 255, 255, 0.45);
+     font-size: 15px;
+   }
+
+   .authorDescription {
+     color: rgba(255, 255, 255, 0.58);
+     line-height: 1.9;
+     font-size: 15px;
+     margin-bottom: 24px;
+   }
+
+   .authorSocial {
+     background: #171717;
+     border-radius: 16px;
+     padding: 18px 20px;
+     display: flex;
+     align-items: center;
+     justify-content: space-between;
+   }
+
+   .socialNick {
+     color: #cf7d58;
+     font-size: 16px;
+   }
+
+   .socialArrow {
+     color: #f5efeb;
+     font-size: 24px;
+   }
+
+   .statsCard {
+     background: rgba(26, 26, 26, 1);
+     border-radius: 24px;
+     padding: 24px;
+     display: flex;
+     flex-direction: column;
+     gap: 18px;
+   }
+
+   .statsItem {
+     background: #171717;
+     border-radius: 18px;
+     padding: 18px;
+     display: flex;
+     align-items: center;
+     gap: 18px;
+   }
+
+   .statsLeft {
+     width: 52px;
+     height: 52px;
+
+     border-radius: 14px;
+
+     background: #202020;
+
+     display: flex;
+     align-items: center;
+     justify-content: center;
+
+     font-size: 22px;
+
+     color: #cf7d58;
+   }
+
+   .statsRight {
+     display: flex;
+     align-items: center;
+     justify-content: space-between;
+
+     width: 100%;
+   }
+
+   .statsTitle {
+     color: rgba(255, 255, 255, 0.45);
+
+     font-size: 13px;
+
+     letter-spacing: 1px;
+   }
+
+   .statsNumber {
+     color: #f5efeb;
+
+     font-size: 22px;
+
+     font-weight: 600;
+   }
+
+   @media (max-width: 1200px) {
+     .blogWrapper {
+       grid-template-columns: 1fr;
+     }
+
+     .rightSidebar {
+       position: relative;
+       top: 0;
+     }
+
+     .socialSidebar {
+       display: none;
+     }
+   }
+
+   @media (max-width: 768px) {
+     .minimalismBlog {
+       padding: 20px;
+     }
+
+     .blogContent {
+       padding: 30px;
+     }
+
+     .sectionTitle {
+       font-size: 28px;
+     }
+
+     .sectionParagraph {
+       font-size: 16px;
+       line-height: 1.8;
+     }
+
+     .authorCard,
+     .statsCard {
+       padding: 20px;
+     }
+   }
+
